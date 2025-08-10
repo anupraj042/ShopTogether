@@ -1,0 +1,59 @@
+// FILE: profile.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopTogether — Profile</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg">
+  <header role="banner" class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="ShopTogether home">
+        <img src="https://via.placeholder.com/150x40/FF8C42/FFFFFF?text=ShopTogether" alt="ShopTogether logo">
+      </a>
+
+      <nav role="navigation" aria-label="Main Navigation" class="main-nav" id="mainNav4">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="cart.html">Cart <span id="cartCounterHeader4" class="counter">0</span></a></li>
+          <li><a class="active" href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobileMenuBtn4" class="mobile-menu-btn" aria-expanded="false" aria-controls="mainNav4" aria-label="Open menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section profile">
+      <div class="profile-card">
+        <img class="avatar" src="https://via.placeholder.com/100/CCCCCC/FFFFFF?text=You" alt="Profile picture">
+        <div>
+          <h3>John Doe</h3>
+          <p class="muted">john@example.com</p>
+        </div>
+      </div>
+
+      <h3>Your Wishlist</h3>
+      <div id="wishlist" class="product-grid" aria-live="polite">
+        <!-- wishlist items here -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="yearPr"></span> ShopTogether</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('yearPr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

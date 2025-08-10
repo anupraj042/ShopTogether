@@ -1,0 +1,78 @@
+// FILE: index.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopTogether — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg">
+  <header role="banner" class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="ShopTogether home">
+        <!-- Replace with your logo image when ready -->
+       <img src="assets/images/logo.png" alt="ShopTogether logo">
+      </a>
+
+      <nav role="navigation" aria-label="Main Navigation" class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="cart.html">Cart <span id="cartCounterHeader" class="counter">0</span></a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>ShopTogether — Family friendly shopping</h1>
+        <p>Share a cart with family members using a Family ID. Add items to wishlist and filter by category.</p>
+
+        <div class="search-row" role="search">
+          <input id="searchInput" type="search" placeholder="Search products, e.g. sneakers" aria-label="Search products">
+          <select id="categorySelect" aria-label="Filter by category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <img src="https://via.placeholder.com/320x220/6ECFF6/FFFFFF?text=Featured" alt="Featured placeholder" width="320" height="220">
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Featured Products</h2>
+      <div id="featuredList" class="product-grid" aria-live="polite">
+        <!-- JS will inject featured product cards here -->
+      </div>
+    </section>
+
+    <section class="container section small">
+      <a class="cta" href="products.html">Browse all products</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> ShopTogether — Built for students & families</p>
+    </div>
+  </footer>
+
+  <!-- Screenshots placeholders -->
+  <!-- ![screenshot-desktop](replace-with-screenshot.png) -->
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

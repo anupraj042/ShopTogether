@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p1",
+    "title": "Classic White Sneakers",
+    "price": 49.99,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/400/FFFFFF/111111?text=Sneakers",
+    "featured": true
+  },
+  {
+    "id": "p2",
+    "title": "Blue Hoodie",
+    "price": 29.99,
+    "category": "Apparel",
+    "image": "https://via.placeholder.com/400/6ECFF6/111111?text=Hoodie",
+    "featured": true
+  },
+  {
+    "id": "p3",
+    "title": "Wireless Earbuds",
+    "price": 59.99,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/400/CCCCCC/111111?text=Earbuds",
+    "featured": false
+  },
+  {
+    "id": "p4",
+    "title": "Stainless Water Bottle",
+    "price": 15.99,
+    "category": "Home",
+    "image": "https://via.placeholder.com/400/FF8C42/FFFFFF?text=Bottle",
+    "featured": true
+  },
+  {
+    "id": "p5",
+    "title": "Canvas Tote Bag",
+    "price": 12.99,
+    "category": "Accessories",
+    "image": "https://via.placeholder.com/400/FFFFFF/111111?text=Tote",
+    "featured": false
+  },
+  {
+    "id": "p6",
+    "title": "Smartwatch",
+    "price": 89.99,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/400/6ECFF6/111111?text=Watch",
+    "featured": false
+  },
+  {
+    "id": "p7",
+    "title": "Running Shorts",
+    "price": 19.99,
+    "category": "Apparel",
+    "image": "https://via.placeholder.com/400/FFFFFF/111111?text=Shorts",
+    "featured": false
+  },
+  {
+    "id": "p8",
+    "title": "Board Game",
+    "price": 24.99,
+    "category": "Toys",
+    "image": "https://via.placeholder.com/400/FF8C42/FFFFFF?text=Game",
+    "featured": false
+  }
+]

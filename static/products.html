@@ -1,0 +1,57 @@
+// FILE: products.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopTogether — Products</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg">
+  <header role="banner" class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="ShopTogether home">
+        <img src="https://via.placeholder.com/150x40/FF8C42/FFFFFF?text=ShopTogether" alt="ShopTogether logo">
+      </a>
+
+      <nav role="navigation" aria-label="Main Navigation" class="main-nav" id="mainNav2">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="products.html">Products</a></li>
+          <li><a href="cart.html">Cart <span id="cartCounterHeader2" class="counter">0</span></a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobileMenuBtn2" class="mobile-menu-btn" aria-expanded="false" aria-controls="mainNav2" aria-label="Open menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <div class="controls-row">
+        <input id="searchInputProducts" type="search" placeholder="Search products..." aria-label="Search products">
+        <select id="categorySelectProducts" aria-label="Filter by category">
+          <option value="">All categories</option>
+        </select>
+      </div>
+
+      <div id="productsGrid" class="product-grid" aria-live="polite">
+        <!-- JS injects the product cards -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="yearP"></span> ShopTogether</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('yearP').textContent = new Date().getFullYear();</script>
+</body>
+</html>

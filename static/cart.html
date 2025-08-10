@@ -1,0 +1,65 @@
+// FILE: cart.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopTogether — Cart</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg">
+  <header role="banner" class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="ShopTogether home">
+        <img src="https://via.placeholder.com/150x40/FF8C42/FFFFFF?text=ShopTogether" alt="ShopTogether logo">
+      </a>
+
+      <nav role="navigation" aria-label="Main Navigation" class="main-nav" id="mainNav3">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a class="active" href="cart.html">Cart <span id="cartCounterHeader3" class="counter">0</span></a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobileMenuBtn3" class="mobile-menu-btn" aria-expanded="false" aria-controls="mainNav3" aria-label="Open menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h2>Shared Family Cart</h2>
+      <div class="family-join">
+        <label for="familyInput">Family ID:</label>
+        <input id="familyInput" placeholder="e.g. FAMILY123" aria-label="Family ID">
+        <button id="joinFamilyBtn" class="btn">Join</button>
+        <button id="clearFamilyBtn" class="btn ghost">Leave</button>
+        <p id="activeFamilyText" class="muted">Not joined to a family yet.</p>
+      </div>
+
+      <div id="cartItems" class="cart-list" aria-live="polite">
+        <!-- Cart items rendered here -->
+      </div>
+
+      <div class="cart-summary">
+        <p>Total: <strong id="cartTotal">$0.00</strong></p>
+        <button id="checkoutBtn" class="btn primary">Checkout</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="yearC"></span> ShopTogether</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('yearC').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+ 
